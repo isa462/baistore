@@ -1,0 +1,107 @@
+.section2{
+    border-top: 1px solid #dbe0e8;
+    width: 1440px;
+    height: 585px;
+    .h2{
+        margin-top: 40px;
+        margin-left: 150px;
+    }
+    .cardsSection{
+        width: 1238px;
+        height: 457px;
+        display: flex;
+        margin-left: 150px;
+        .cardsSectionProducts{
+            width: 1238px;
+            height: 417px;
+            .card1{
+            position: relative;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px 0px 0px 15px;
+            width: 301px;
+            height: 417px;    
+            background-color: white;
+            .frame5859{
+                display: flex;
+            }
+            .bg{
+                display: block;
+            }   
+            .positionImg{
+                position: absolute;
+                top: 20px;
+                right: 240px;
+            }
+            .positionImg2{
+                position: absolute;
+                top: 20px;
+                right: 165px;
+            }
+            .nameProdutc{
+                text-align: center;
+                margin-top: 5px;
+            }
+            .infoName{   
+                text-align: center;
+                margin-top: -2px;
+            }
+            .infoProductPrice{
+              display: flex;
+              justify-content: space-between;
+              margin-top: -10px;
+                 .inStock{
+                    display: flex;
+                    gap: 5px;
+                    .green{
+                        width: 6px;
+                        height: 6px;
+                        border-radius: 50%;
+                        padding-top: 22px;
+                        object-fit: contain;
+                    }
+                }
+                .inPrice{
+                    gap: 5px;
+                  .realPrice{
+                    text-decoration: line-through;
+                }   
+                }
+                .inPrice{
+                    display: flex; 
+                    margin-right: 10px;
+                 } 
+            }
+            .btns{
+                display: flex;
+                gap: 10px;  
+            }
+            }
+        }
+         .swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  /* font-size: 18px; */
+  background: #444;
+
+  /* Center slide text vertically */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+    }
+    .paginationPng{
+        margin-left: 740px;
+    }
+}

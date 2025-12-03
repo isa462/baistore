@@ -1,0 +1,114 @@
+/* BurgerMenu.module.css */
+
+.menuWrapper {
+  position: absolute;
+  height:calc( 100% - 50px);
+  background-color: #fff;
+  z-index: 1000;
+  border: 1px 1px 1px 1px solid #282828;
+  width: 100px;
+  height: 900px;
+}
+
+/* Панель с иконками, которая всегда видна */
+.iconBar {
+  border: 1px solid #282828;
+  width: 100px;
+  height: 900px;
+  background-color:  #282828;
+  border-right: 1px  solid #e0e0e0;
+  padding-top: 20px;
+  .icons{
+    margin-top: 25px;
+  }
+}
+.iconItem1{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.iconItem {
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 5px;
+  width: 100px;
+  height: 45px;
+}
+.categoriesMenu {
+  position: absolute;
+  top: 90px;
+  left: 105px;
+  width: 0;
+  overflow: hidden;
+  transition: width 0.3s ease-in-out; 
+  background-color: #fff;
+  /* height: calc(100% - 50px); */
+  
+}
+
+.categoriesMenu.visible {
+  width: 324px;  
+  height: 835px;
+}
+
+.mainCategories {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  /* padding-bottom: -100px; */
+}
+
+.categoryItem {
+  padding: 11px 10px;
+  cursor: pointer;
+  height: 20px;
+  display: flex;
+  justify-content: space-between;
+  .vectorPng{
+     width: 5.5px;
+     height: 9.5px;
+  }
+}
+
+.categoryItem:hover {
+  background-color: #f0f0f0;
+}
+
+/* Второй уровень меню (скрыт по умолчанию) */
+.subCategoriesMenu {
+  top: 95px;
+  position: absolute;
+  left: 400px; /* Справа от первого уровня (50px иконки + 250px категории) */
+  height: 92%;
+  width: 0;
+  overflow: hidden;
+  transition: width 0.3s ease-in-out;
+  background-color: #fff;
+  box-shadow: 1px 0 5px rgba(0,0,0,0.1);
+}
+
+.subCategoriesMenu.visible {
+  width: 324px; /* Ширина второго уровня */
+}
+
+.subCategoriesList {
+  list-style-type: none;
+  padding: 10px 0;
+  margin: 0;
+}
+
+.subCategoriesList li {
+  padding: 8px 15px;
+  cursor: pointer;
+}
+
+.subCategoriesList li:hover {
+  background-color: #f0f0f0;
+}
+@media (max-width:360px){
+    .menuWrapper{
+      display: none;
+    }
+}

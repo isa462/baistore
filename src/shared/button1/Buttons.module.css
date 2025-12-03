@@ -1,0 +1,25 @@
+/* .section2{
+    width: 1440px;
+    height: 583.34px;
+    background-color: black; */
+/* } */
+.gray {
+border: 1px solid #4b5667;
+border-radius: 30px;
+padding: 10px 20px;
+width: 134px;
+height: 37px;
+background-color: white;
+}
+
+
+.blue {
+
+background-color: #00a6e3;
+border: 1px solid #4b5667;
+border-radius: 30px;
+padding: 10px 20px;
+width: 134px;
+height: 37px;
+color: white;
+}

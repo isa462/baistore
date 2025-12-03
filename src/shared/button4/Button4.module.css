@@ -1,0 +1,19 @@
+.gray {
+border-radius: 30px;
+width: 306px;
+height: 37px;
+border: none;
+color: black;
+}
+
+.blue {
+border-radius: 30px;
+width: 306px;
+height: 37px;
+background: #00a6e3;
+border: none;
+color: #ffff;
+}
+.button{
+    width: 100%;
+}

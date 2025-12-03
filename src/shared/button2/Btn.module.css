@@ -1,0 +1,18 @@
+.gray {
+border-radius: 30px;
+padding: 10px 20px;
+width: 134px;
+height: 37px;
+background-color: #ffff;
+border: 1px solid #4b5667;
+}
+
+.blue {
+  border-radius: 30px;
+padding: 10px 20px;
+width: 134px;
+height: 37px;
+background-color:#00a6e3;
+border: none;
+color: white;
+}

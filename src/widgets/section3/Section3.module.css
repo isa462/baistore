@@ -1,0 +1,89 @@
+.section2{
+    width: 1440px;
+    height: 598px;
+    .border{
+         width: 1440px;
+         height: 40px;
+         background-color:   #f2f3f7;
+    }
+    .btn3{
+        margin-left: 1200px;
+        margin-top: -40px;
+    }
+    .h2{
+        margin-top: 40px;
+        margin-left: 150px;
+    }
+    .cardsSection{
+        width: 1238px;
+        height: 457px;
+        display: flex;
+        margin-left: 150px;
+        padding-top: 40px;
+        .cardsSectionProducts{
+            width: 1238px;
+            height: 417px;
+            .card1{
+            position: relative;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px 0px 0px 15px;
+            width: 301px;
+            height: 417px;    
+            background-color: white;
+            .frame5859{
+                display: flex;
+            }
+            .bg{
+                display: block;
+            }   
+            .positionImg{
+                position: absolute;
+                top: 20px;
+                right: 240px;
+            }
+            .positionImg2{
+                position: absolute;
+                top: 20px;
+                right: 165px;
+            }
+            .nameProdutc{
+                text-align: center;
+                margin-top: 5px;
+            }
+            .infoName{   
+                text-align: center;
+                margin-top: -2px;
+            }
+            .infoProductPrice{
+              display: flex;
+              justify-content: space-evenly;
+             
+              margin-top: -10px;
+                 .inStock{
+                    display: flex;
+                    justify-content: space-evenly;
+                    gap: 5px;
+                    .green{
+                        object-fit: contain;
+                    }
+                }
+                .inPrice{
+                    gap: 5px;
+                  .realPrice{
+                    text-decoration: line-through;
+                }   
+                }
+                .inPrice{
+                    display: flex; 
+                    margin-right: 10px;
+                 } 
+            }
+            .btns{
+                display: flex;
+                gap: 10px;  
+            }
+            }
+        }
+    }
+}

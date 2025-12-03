@@ -1,0 +1,91 @@
+.section1{
+    width: 1440px;
+    height: 830px;
+    background-color: #f2f3f7;
+    margin-top: 50px;  
+    .sectionImg{
+       margin-left: 145px;
+       margin-top: 50px;
+    }
+    .popularText{
+        margin-left: 145px;
+        margin-top: 95px;
+    }
+    .popularPtoducts{
+        width: 1239px;
+        height: 217px;
+        margin-top: 30px;
+        margin-left: 150px;
+        gap: 60px;
+        .cardPopular{
+            width: 1239px;
+            height: 149px;
+            .cards{
+                width: 120px;
+                height: 149px;
+                .cardTxt{
+                    text-align: center;
+                    margin-top: 5px;
+                }
+            }
+        }
+        .cPs{
+            display: flex;
+        }   
+    }
+    .tochki{
+    padding-top: 55px;
+    margin-left: 570px;
+    } 
+    .swiper {
+  width: 100%;
+  height: 100%;
+}
+.swiper-slide {
+  text-align: center;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+}
+ @media (max-width:360px){
+
+    .section1{
+        background-color: white;
+    }
+  .conSection{
+     max-width: 328px;
+     height: auto;
+     margin: 0 auto;
+     width: 100%;
+  }
+    .sectionImg{
+       max-width: 200%;
+       max-height: 100%;
+    }
+    .tochki{
+        display: none;
+    }
+    .cPs{
+      width: 100%;
+    max-width: 328px; 
+    height: auto;    
+    margin: 0 auto; 
+    }
+    .swiper{
+      width: 100%;
+      height: auto;
+    }
+    .popularPtoducts{
+      width: auto;
+      height: auto;
+    }
+} 
